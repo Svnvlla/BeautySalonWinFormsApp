@@ -2912,11 +2912,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj",
+      "projectUniqueName": "D:\\Users\\Anna\\Documents\\projects_VS\\test-repo\\BeautySalonWinFormsApp\\ПР_3\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj",
       "projectName": "BeautySalonWinFormsApp",
-      "projectPath": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj",
+      "projectPath": "D:\\Users\\Anna\\Documents\\projects_VS\\test-repo\\BeautySalonWinFormsApp\\ПР_3\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj",
       "packagesPath": "C:\\Users\\PC\\.nuget\\packages\\",
-      "outputPath": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\obj\\",
+      "outputPath": "D:\\Users\\Anna\\Documents\\projects_VS\\test-repo\\BeautySalonWinFormsApp\\ПР_3\\BeautySalonWinFormsApp\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "D:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

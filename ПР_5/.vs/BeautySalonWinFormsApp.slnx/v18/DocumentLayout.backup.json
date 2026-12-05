@@ -1,0 +1,247 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|d:\\users\\anna\\documents\\projects_vs\\beautysalonwinformsapp\\beautysalonwinformsapp\\formchart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|solutionrelative:beautysalonwinformsapp\\formchart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|d:\\users\\anna\\documents\\projects_vs\\beautysalonwinformsapp\\beautysalonwinformsapp\\formchart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|solutionrelative:beautysalonwinformsapp\\formchart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\beautysalonwinformsapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|solutionrelative:beautysalonwinformsapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|d:\\users\\anna\\documents\\projects_vs\\beautysalonwinformsapp\\beautysalonwinformsapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|solutionrelative:beautysalonwinformsapp\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|d:\\users\\anna\\documents\\projects_vs\\beautysalonwinformsapp\\beautysalonwinformsapp\\formclientadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|solutionrelative:beautysalonwinformsapp\\formclientadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|d:\\users\\anna\\documents\\projects_vs\\beautysalonwinformsapp\\beautysalonwinformsapp\\formserviceadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|solutionrelative:beautysalonwinformsapp\\formserviceadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\beautysalonwinformsapp\\formserviceadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|solutionrelative:beautysalonwinformsapp\\formserviceadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|d:\\users\\anna\\documents\\projects_vs\\beautysalonwinformsapp\\beautysalonwinformsapp\\formappointmentadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|solutionrelative:beautysalonwinformsapp\\formappointmentadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\beautysalonwinformsapp\\formappointmentadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|solutionrelative:beautysalonwinformsapp\\formappointmentadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\beautysalonwinformsapp\\formclientadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|solutionrelative:beautysalonwinformsapp\\formclientadd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|d:\\users\\anna\\documents\\projects_vs\\beautysalonwinformsapp\\beautysalonwinformsapp\\formmasteradd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|solutionrelative:beautysalonwinformsapp\\formmasteradd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\beautysalonwinformsapp\\formmasteradd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|solutionrelative:beautysalonwinformsapp\\formmasteradd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|d:\\users\\anna\\documents\\projects_vs\\beautysalonwinformsapp\\beautysalonwinformsapp\\data\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|solutionrelative:beautysalonwinformsapp\\data\\appointment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|d:\\users\\anna\\documents\\projects_vs\\beautysalonwinformsapp\\beautysalonwinformsapp\\formappointmentadd.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8350AB2-0555-FB38-A207-83B5CB12C040}|BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj|solutionrelative:beautysalonwinformsapp\\formappointmentadd.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\Form1.cs",
+              "RelativeDocumentMoniker": "BeautySalonWinFormsApp\\Form1.cs",
+              "ToolTip": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\Form1.cs",
+              "RelativeToolTip": "BeautySalonWinFormsApp\\Form1.cs",
+              "ViewState": "AgIAADICAAAAAAAAAAAlwEACAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-07T23:33:20.778Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\Form1.cs",
+              "RelativeDocumentMoniker": "BeautySalonWinFormsApp\\Form1.cs",
+              "ToolTip": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "BeautySalonWinFormsApp\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T19:25:54.017Z",
+              "IsPinned": true,
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormChart.cs",
+              "DocumentMoniker": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\FormChart.cs",
+              "RelativeDocumentMoniker": "BeautySalonWinFormsApp\\FormChart.cs",
+              "ToolTip": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\FormChart.cs*",
+              "RelativeToolTip": "BeautySalonWinFormsApp\\FormChart.cs*",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwBgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T17:40:57.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormChart.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\FormChart.cs",
+              "RelativeDocumentMoniker": "BeautySalonWinFormsApp\\FormChart.cs",
+              "ToolTip": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\FormChart.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "RelativeToolTip": "BeautySalonWinFormsApp\\FormChart.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T17:25:34.653Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormClientAdd.cs",
+              "DocumentMoniker": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\FormClientAdd.cs",
+              "RelativeDocumentMoniker": "BeautySalonWinFormsApp\\FormClientAdd.cs",
+              "ToolTip": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\FormClientAdd.cs",
+              "RelativeToolTip": "BeautySalonWinFormsApp\\FormClientAdd.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAlwFgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T21:58:04.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormappointmentAdd.cs",
+              "DocumentMoniker": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\FormappointmentAdd.cs",
+              "RelativeDocumentMoniker": "BeautySalonWinFormsApp\\FormappointmentAdd.cs",
+              "ToolTip": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\FormappointmentAdd.cs",
+              "RelativeToolTip": "BeautySalonWinFormsApp\\FormappointmentAdd.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAIA3wBwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T21:30:45.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormServiceAdd.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\FormServiceAdd.cs",
+              "RelativeDocumentMoniker": "BeautySalonWinFormsApp\\FormServiceAdd.cs",
+              "ToolTip": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\FormServiceAdd.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "BeautySalonWinFormsApp\\FormServiceAdd.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T19:43:07.955Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormServiceAdd.cs",
+              "DocumentMoniker": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\FormServiceAdd.cs",
+              "RelativeDocumentMoniker": "BeautySalonWinFormsApp\\FormServiceAdd.cs",
+              "ToolTip": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\FormServiceAdd.cs",
+              "RelativeToolTip": "BeautySalonWinFormsApp\\FormServiceAdd.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAlwI8AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T19:43:10.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormClientAdd.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\FormClientAdd.cs",
+              "RelativeDocumentMoniker": "BeautySalonWinFormsApp\\FormClientAdd.cs",
+              "ToolTip": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\FormClientAdd.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "BeautySalonWinFormsApp\\FormClientAdd.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T19:43:57.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormappointmentAdd.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\FormappointmentAdd.cs",
+              "RelativeDocumentMoniker": "BeautySalonWinFormsApp\\FormappointmentAdd.cs",
+              "ToolTip": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\FormappointmentAdd.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "BeautySalonWinFormsApp\\FormappointmentAdd.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-15T20:14:19.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormMasterAdd.cs",
+              "DocumentMoniker": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\FormMasterAdd.cs",
+              "RelativeDocumentMoniker": "BeautySalonWinFormsApp\\FormMasterAdd.cs",
+              "ToolTip": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\FormMasterAdd.cs",
+              "RelativeToolTip": "BeautySalonWinFormsApp\\FormMasterAdd.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAtwCEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T19:43:26.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormMasterAdd.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\FormMasterAdd.cs",
+              "RelativeDocumentMoniker": "BeautySalonWinFormsApp\\FormMasterAdd.cs",
+              "ToolTip": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\FormMasterAdd.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "BeautySalonWinFormsApp\\FormMasterAdd.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T19:43:25.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Appointment.cs",
+              "DocumentMoniker": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\Data\\Appointment.cs",
+              "RelativeDocumentMoniker": "BeautySalonWinFormsApp\\Data\\Appointment.cs",
+              "ToolTip": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\Data\\Appointment.cs",
+              "RelativeToolTip": "BeautySalonWinFormsApp\\Data\\Appointment.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T19:44:36.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormappointmentAdd.Designer.cs",
+              "DocumentMoniker": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\FormappointmentAdd.Designer.cs",
+              "RelativeDocumentMoniker": "BeautySalonWinFormsApp\\FormappointmentAdd.Designer.cs",
+              "ToolTip": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\FormappointmentAdd.Designer.cs",
+              "RelativeToolTip": "BeautySalonWinFormsApp\\FormappointmentAdd.Designer.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAuwFsBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T21:31:14.363Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
