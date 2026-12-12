@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Report ScriptLanguage="CSharp" ReportInfo.CreatorVersion="2026.2.0.0">
+	<Dictionary>
+		<BusinessObjectDataSource Name="Appointments" ReferenceName="Appointments" DataType="System.Int32" Enabled="true">
+			<Column Name="Id" DataType="System.Int32"/>
+			<Column Name="ClientSurname" DataType="System.String"/>
+			<Column Name="ServiceTitle" DataType="System.String"/>
+			<Column Name="Date" DataType="System.String"/>
+			<Column Name="Time" DataType="System.String"/>
+			<Column Name="Price" DataType="System.Int32"/>
+			<Column Name="Status" DataType="System.String"/>
+		</BusinessObjectDataSource>
+		<Parameter Name="MasterName" DataType="System.String" AsString=""/>
+	</Dictionary>
+	<ReportPage Name="Page1" Watermark.Font="Arial, 60pt">
+		<ReportTitleBand Name="ReportTitle1" Width="718.2" Height="37.8"/>
+		<PageHeaderBand Name="PageHeader1" Top="41.8" Width="718.2" Height="56.7">
+			<TextObject Name="TextTitle" Left="18.9" Top="9.45" Width="680.4" Height="22.68" Text="Отчёт по записям мастера [MasterName]" HorzAlign="Center" Font="Arial, 12pt, style=Bold"/>
+			<ChildBand Name="Child1" Top="102.5" Width="718.2" Height="28.35">
+				<TableObject Name="Table1" Left="18.9" Top="5" Width="680.4" Height="22">
+					<TableColumn Name="Column1" Width="45"/>
+					<TableColumn Name="Column2" Width="115"/>
+					<TableColumn Name="Column3" Width="180"/>
+					<TableColumn Name="Column4" Width="85"/>
+					<TableColumn Name="Column5" Width="85"/>
+					<TableColumn Name="Column6" Width="65"/>
+					<TableColumn Name="Column7" Width="105.4"/>
+					<TableRow Name="Row1">
+						<TableCell Name="Cell1" Border.Lines="All" Text="ID" HorzAlign="Center" Font="Arial, 9pt, style=Bold"/>
+						<TableCell Name="Cell2" Border.Lines="All" Text="Клиент" HorzAlign="Center" Font="Arial, 9pt, style=Bold"/>
+						<TableCell Name="Cell3" Border.Lines="All" Text="Услуга" HorzAlign="Center" Font="Arial, 9pt, style=Bold"/>
+						<TableCell Name="Cell4" Border.Lines="All" Text="Дата" HorzAlign="Center" Font="Arial, 9pt, style=Bold"/>
+						<TableCell Name="Cell5" Border.Lines="All" Text="Время" HorzAlign="Center" Font="Arial, 9pt, style=Bold"/>
+						<TableCell Name="Cell6" Border.Lines="All" Text="Цена" HorzAlign="Center" Font="Arial, 9pt, style=Bold"/>
+						<TableCell Name="Cell7" Border.Lines="All" Text="Статус" HorzAlign="Center" Font="Arial, 9pt, style=Bold"/>
+					</TableRow>
+				</TableObject>
+			</ChildBand>
+		</PageHeaderBand>
+		<DataBand Name="Data1" Top="134.85" Width="718.2" Height="22" DataSource="Appointments">
+			<TableObject Name="Table2" Left="18.9" Width="680.4" Height="22" Border.Lines="All">
+				<TableColumn Name="Column8" Width="45"/>
+				<TableColumn Name="Column9" Width="115"/>
+				<TableColumn Name="Column10" Width="180"/>
+				<TableColumn Name="Column11" Width="85"/>
+				<TableColumn Name="Column12" Width="85"/>
+				<TableColumn Name="Column13" Width="65"/>
+				<TableColumn Name="Column14" Width="105.4"/>
+				<TableRow Name="Row2">
+					<TableCell Name="Cell8" Border.Lines="Right" Text="[Appointments.Id]" HorzAlign="Center" Font="Arial, 9pt"/>
+					<TableCell Name="Cell9" Border.Lines="Right" Text="[Appointments.ClientSurname]" HorzAlign="Center" Font="Arial, 9pt"/>
+					<TableCell Name="Cell10" Border.Lines="Right" Text="[Appointments.ServiceTitle]" HorzAlign="Center" Font="Arial, 9pt"/>
+					<TableCell Name="Cell11" Border.Lines="Right" Text="[Appointments.Date]" HorzAlign="Center" Font="Arial, 9pt"/>
+					<TableCell Name="Cell12" Border.Lines="Right" Text="[Appointments.Time]" HorzAlign="Center" Font="Arial, 9pt"/>
+					<TableCell Name="Cell13" Border.Lines="Right" Text="[Appointments.Price]" HorzAlign="Center" Font="Arial, 9pt"/>
+					<TableCell Name="Cell14" Text="[Appointments.Status]" HorzAlign="Center" Font="Arial, 9pt"/>
+				</TableRow>
+			</TableObject>
+		</DataBand>
+		<PageFooterBand Name="PageFooter1" Top="160.85" Width="718.2" Height="45">
+			<TextObject Name="TextDate" Left="18.9" Top="15" Width="150" Height="18.9" Text="[Date]" HorzAlign="Left" Font="Arial, 9pt, style=Bold"/>
+			<TextObject Name="TextPage" Left="463.05" Top="15" Width="236.25" Height="18.9" Text="Страница [Page#] / [TotalPages#]" HorzAlign="Right" Font="Arial, 9pt, style=Bold"/>
+		</PageFooterBand>
+	</ReportPage>
+</Report>

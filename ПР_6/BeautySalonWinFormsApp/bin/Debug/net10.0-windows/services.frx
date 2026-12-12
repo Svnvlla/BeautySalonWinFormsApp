@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Report ScriptLanguage="CSharp" ReportInfo.CreatorVersion="2026.2.0.0">
+	<Dictionary>
+		<BusinessObjectDataSource Name="Services" ReferenceName="Services" DataType="System.Int32" Enabled="true">
+			<Column Name="Id" DataType="System.Int32"/>
+			<Column Name="Title" DataType="System.String"/>
+			<Column Name="Description" DataType="System.String"/>
+			<Column Name="Duration" DataType="System.Int32"/>
+			<Column Name="Price" DataType="System.Int32"/>
+		</BusinessObjectDataSource>
+	</Dictionary>
+	<ReportPage Name="Page1" Watermark.Font="Arial, 60pt">
+		<PageHeaderBand Name="PageHeader1" Width="718.2" Height="56.7">
+			<TextObject Name="TextTitle" Left="18.9" Top="9.45" Width="680.4" Height="22.68" Text="Прайс-лист услуг салона красоты" HorzAlign="Center" Font="Arial, 13pt, style=Bold"/>
+			<ChildBand Name="Child1" Top="60.7" Width="718.2" Height="28.35">
+				<TableObject Name="Table1" Left="18.9" Top="5" Width="680.4" Height="22">
+					<TableColumn Name="Column1" Width="40"/>
+					<TableColumn Name="Column2" Width="190"/>
+					<TableColumn Name="Column3" Width="260.4"/>
+					<TableColumn Name="Column4" Width="95"/>
+					<TableColumn Name="Column5" Width="95"/>
+					<TableRow Name="Row1">
+						<TableCell Name="Cell1" Border.Lines="All" Text="ID" HorzAlign="Center" VertAlign="Center" Font="Arial, 9pt, style=Bold"/>
+						<TableCell Name="Cell2" Border.Lines="All" Text="Наименование услуги" HorzAlign="Center" VertAlign="Center" Font="Arial, 9pt, style=Bold"/>
+						<TableCell Name="Cell3" Border.Lines="All" Text="Описание" HorzAlign="Center" VertAlign="Center" Font="Arial, 9pt, style=Bold"/>
+						<TableCell Name="Cell4" Border.Lines="All" Text="Длительность" HorzAlign="Center" VertAlign="Center" Font="Arial, 9pt, style=Bold"/>
+						<TableCell Name="Cell5" Border.Lines="All" Text="Цена (руб.)" HorzAlign="Center" VertAlign="Center" Font="Arial, 9pt, style=Bold"/>
+					</TableRow>
+				</TableObject>
+			</ChildBand>
+		</PageHeaderBand>
+		<DataBand Name="Data1" Top="93.05" Width="718.2" Height="38" CanGrow="true" DataSource="Services">
+			<TableObject Name="Table2" Left="18.9" Width="680.4" Height="38" Border.Lines="All">
+				<TableColumn Name="Column6" Width="40"/>
+				<TableColumn Name="Column7" Width="190"/>
+				<TableColumn Name="Column8" Width="260.4"/>
+				<TableColumn Name="Column9" Width="95"/>
+				<TableColumn Name="Column10" Width="95"/>
+				<TableRow Name="Row2" Height="38" AutoSize="true">
+					<TableCell Name="Cell6" Border.Lines="Right" Padding="4, 4, 4, 4" Text="[Services.Id]" HorzAlign="Center" VertAlign="Center" Font="Arial, 9pt"/>
+					<TableCell Name="Cell7" Border.Lines="Right" Padding="5, 4, 5, 4" Text="[Services.Title]" HorzAlign="Left" VertAlign="Center" Font="Arial, 9pt"/>
+					<TableCell Name="Cell8" Border.Lines="Right" Padding="5, 4, 5, 4" Text="[Services.Description]" HorzAlign="Left" VertAlign="Center" Font="Arial, 8.5pt"/>
+					<TableCell Name="Cell9" Border.Lines="Right" Padding="4, 4, 4, 4" Text="[Services.Duration] мин." HorzAlign="Center" VertAlign="Center" Font="Arial, 9pt"/>
+					<TableCell Name="Cell10" Padding="4, 4, 4, 4" Text="[Services.Price]" HorzAlign="Center" VertAlign="Center" Font="Arial, 9pt"/>
+				</TableRow>
+			</TableObject>
+		</DataBand>
+		<PageFooterBand Name="PageFooter1" Top="135.05" Width="718.2" Height="45">
+			<TextObject Name="TextDate" Left="18.9" Top="15" Width="150" Height="18.9" Text="[Date]" HorzAlign="Left" Font="Arial, 9pt, style=Bold"/>
+			<TextObject Name="TextPage" Left="463.05" Top="15" Width="236.25" Height="18.9" Text="Страница [Page#] / [TotalPages#]" HorzAlign="Right" Font="Arial, 9pt, style=Bold"/>
+		</PageFooterBand>
+	</ReportPage>
+</Report>
