@@ -291,3 +291,4 @@ D:\Users\Anna\Documents\projects_VS\test-repo\BeautySalonWinFormsApp\ПР_4\Beau
 D:\Users\Anna\Documents\projects_VS\test-repo\BeautySalonWinFormsApp\ПР_4\BeautySalonWinFormsApp\obj\Debug\net10.0-windows\BeautySalonWinFormsApp.pdb
 D:\Users\Anna\Documents\projects_VS\test-repo\BeautySalonWinFormsApp\ПР_4\BeautySalonWinFormsApp\obj\Debug\net10.0-windows\BeautySalonWinFormsApp.genruntimeconfig.cache
 D:\Users\Anna\Documents\projects_VS\test-repo\BeautySalonWinFormsApp\ПР_4\BeautySalonWinFormsApp\obj\Debug\net10.0-windows\ref\BeautySalonWinFormsApp.dll
+D:\Users\Anna\Documents\projects_VS\test-repo\BeautySalonWinFormsApp\ПР_4\BeautySalonWinFormsApp\bin\Debug\net10.0-windows\BeautySalonWinFormsApp.runtimeconfig.dev.json

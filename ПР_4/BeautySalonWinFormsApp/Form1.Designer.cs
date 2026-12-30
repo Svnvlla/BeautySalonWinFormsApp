@@ -28,10 +28,10 @@
         /// </summary>
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle8 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle5 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle6 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle7 = new DataGridViewCellStyle();
             MenuStrip1 = new MenuStrip();
             MenuItemFile = new ToolStripMenuItem();
             MenuItemExit = new ToolStripMenuItem();
@@ -123,6 +123,9 @@
             buttonDeleteClientColumn = new DataGridViewButtonColumn();
             tabPageAppointments = new TabPage();
             groupBoxSearchAppointment = new GroupBox();
+            comboBoxSearchService = new ComboBox();
+            comboBoxSearchMaster = new ComboBox();
+            comboBoxSearchClient = new ComboBox();
             buttonResetAppointment_Click = new Button();
             buttonSearchAppointment = new Button();
             numericUpDownSearchAppointmentPrice = new NumericUpDown();
@@ -131,15 +134,9 @@
             labelSearchAppointmentDate = new Label();
             comboBoxSearchAppointmentStatus = new ComboBox();
             labelSearchAppointmentStatus = new Label();
-            buttonResetAppointmentServiceId = new Button();
-            numericUpDownSearchAppointmentServiceId = new NumericUpDown();
-            labelSearchAppointmentServiceId = new Label();
-            buttonResetAppointmentMasterId = new Button();
-            numericUpDownSearchAppointmentMasterId = new NumericUpDown();
-            labelSearchAppointmentMasterId = new Label();
-            buttonResetAppointmentClientId = new Button();
-            numericUpDownSearchAppointmentClientId = new NumericUpDown();
-            labelSearchAppointmentClientId = new Label();
+            labelSearchAppointmentService = new Label();
+            labelSearchAppointmentMaster = new Label();
+            labelSearchAppointmentClient = new Label();
             buttonAddAppointment = new Button();
             dataGridViewAppointments = new DataGridView();
             idAppointmentColumn = new DataGridViewTextBoxColumn();
@@ -173,9 +170,6 @@
             tabPageAppointments.SuspendLayout();
             groupBoxSearchAppointment.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)numericUpDownSearchAppointmentPrice).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDownSearchAppointmentServiceId).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDownSearchAppointmentMasterId).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDownSearchAppointmentClientId).BeginInit();
             ((System.ComponentModel.ISupportInitialize)dataGridViewAppointments).BeginInit();
             SuspendLayout();
             // 
@@ -990,9 +984,9 @@
             // birthDateClientColumn
             // 
             birthDateClientColumn.DataPropertyName = "BirthDate";
-            dataGridViewCellStyle1.Format = "d";
-            dataGridViewCellStyle1.NullValue = null;
-            birthDateClientColumn.DefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle8.Format = "d";
+            dataGridViewCellStyle8.NullValue = null;
+            birthDateClientColumn.DefaultCellStyle = dataGridViewCellStyle8;
             birthDateClientColumn.HeaderText = "Дата рождения";
             birthDateClientColumn.Name = "birthDateClientColumn";
             birthDateClientColumn.Resizable = DataGridViewTriState.True;
@@ -1033,6 +1027,9 @@
             // 
             // groupBoxSearchAppointment
             // 
+            groupBoxSearchAppointment.Controls.Add(comboBoxSearchService);
+            groupBoxSearchAppointment.Controls.Add(comboBoxSearchMaster);
+            groupBoxSearchAppointment.Controls.Add(comboBoxSearchClient);
             groupBoxSearchAppointment.Controls.Add(buttonResetAppointment_Click);
             groupBoxSearchAppointment.Controls.Add(buttonSearchAppointment);
             groupBoxSearchAppointment.Controls.Add(numericUpDownSearchAppointmentPrice);
@@ -1041,21 +1038,43 @@
             groupBoxSearchAppointment.Controls.Add(labelSearchAppointmentDate);
             groupBoxSearchAppointment.Controls.Add(comboBoxSearchAppointmentStatus);
             groupBoxSearchAppointment.Controls.Add(labelSearchAppointmentStatus);
-            groupBoxSearchAppointment.Controls.Add(buttonResetAppointmentServiceId);
-            groupBoxSearchAppointment.Controls.Add(numericUpDownSearchAppointmentServiceId);
-            groupBoxSearchAppointment.Controls.Add(labelSearchAppointmentServiceId);
-            groupBoxSearchAppointment.Controls.Add(buttonResetAppointmentMasterId);
-            groupBoxSearchAppointment.Controls.Add(numericUpDownSearchAppointmentMasterId);
-            groupBoxSearchAppointment.Controls.Add(labelSearchAppointmentMasterId);
-            groupBoxSearchAppointment.Controls.Add(buttonResetAppointmentClientId);
-            groupBoxSearchAppointment.Controls.Add(numericUpDownSearchAppointmentClientId);
-            groupBoxSearchAppointment.Controls.Add(labelSearchAppointmentClientId);
+            groupBoxSearchAppointment.Controls.Add(labelSearchAppointmentService);
+            groupBoxSearchAppointment.Controls.Add(labelSearchAppointmentMaster);
+            groupBoxSearchAppointment.Controls.Add(labelSearchAppointmentClient);
             groupBoxSearchAppointment.Location = new Point(702, 22);
             groupBoxSearchAppointment.Name = "groupBoxSearchAppointment";
             groupBoxSearchAppointment.Size = new Size(252, 336);
             groupBoxSearchAppointment.TabIndex = 6;
             groupBoxSearchAppointment.TabStop = false;
             groupBoxSearchAppointment.Text = "Поиск записи";
+            // 
+            // comboBoxSearchService
+            // 
+            comboBoxSearchService.DropDownStyle = ComboBoxStyle.DropDownList;
+            comboBoxSearchService.FormattingEnabled = true;
+            comboBoxSearchService.Location = new Point(6, 125);
+            comboBoxSearchService.Name = "comboBoxSearchService";
+            comboBoxSearchService.Size = new Size(150, 23);
+            comboBoxSearchService.TabIndex = 19;
+            // 
+            // comboBoxSearchMaster
+            // 
+            comboBoxSearchMaster.DropDownStyle = ComboBoxStyle.DropDownList;
+            comboBoxSearchMaster.FormattingEnabled = true;
+            comboBoxSearchMaster.Location = new Point(6, 81);
+            comboBoxSearchMaster.Name = "comboBoxSearchMaster";
+            comboBoxSearchMaster.Size = new Size(150, 23);
+            comboBoxSearchMaster.TabIndex = 18;
+            // 
+            // comboBoxSearchClient
+            // 
+            comboBoxSearchClient.DropDownStyle = ComboBoxStyle.DropDownList;
+            comboBoxSearchClient.FormattingEnabled = true;
+            comboBoxSearchClient.Location = new Point(6, 37);
+            comboBoxSearchClient.Name = "comboBoxSearchClient";
+            comboBoxSearchClient.Size = new Size(150, 23);
+            comboBoxSearchClient.TabIndex = 17;
+            comboBoxSearchClient.SelectedIndexChanged += comboBox1_SelectedIndexChanged;
             // 
             // buttonResetAppointment_Click
             // 
@@ -1082,7 +1101,7 @@
             numericUpDownSearchAppointmentPrice.Location = new Point(6, 257);
             numericUpDownSearchAppointmentPrice.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             numericUpDownSearchAppointmentPrice.Name = "numericUpDownSearchAppointmentPrice";
-            numericUpDownSearchAppointmentPrice.Size = new Size(143, 23);
+            numericUpDownSearchAppointmentPrice.Size = new Size(150, 23);
             numericUpDownSearchAppointmentPrice.TabIndex = 14;
             // 
             // labelSearchAppointmentPrice
@@ -1099,7 +1118,7 @@
             dateTimePickerSearchAppointmentDate.Format = DateTimePickerFormat.Short;
             dateTimePickerSearchAppointmentDate.Location = new Point(6, 213);
             dateTimePickerSearchAppointmentDate.Name = "dateTimePickerSearchAppointmentDate";
-            dateTimePickerSearchAppointmentDate.Size = new Size(143, 23);
+            dateTimePickerSearchAppointmentDate.Size = new Size(150, 23);
             dateTimePickerSearchAppointmentDate.TabIndex = 12;
             // 
             // labelSearchAppointmentDate
@@ -1117,7 +1136,7 @@
             comboBoxSearchAppointmentStatus.Items.AddRange(new object[] { "Выполнено", "Запланировано", "Отменено" });
             comboBoxSearchAppointmentStatus.Location = new Point(6, 169);
             comboBoxSearchAppointmentStatus.Name = "comboBoxSearchAppointmentStatus";
-            comboBoxSearchAppointmentStatus.Size = new Size(143, 23);
+            comboBoxSearchAppointmentStatus.Size = new Size(150, 23);
             comboBoxSearchAppointmentStatus.TabIndex = 10;
             // 
             // labelSearchAppointmentStatus
@@ -1129,88 +1148,33 @@
             labelSearchAppointmentStatus.TabIndex = 9;
             labelSearchAppointmentStatus.Text = "Статус записи:";
             // 
-            // buttonResetAppointmentServiceId
+            // labelSearchAppointmentService
             // 
-            buttonResetAppointmentServiceId.Location = new Point(155, 125);
-            buttonResetAppointmentServiceId.Name = "buttonResetAppointmentServiceId";
-            buttonResetAppointmentServiceId.Size = new Size(91, 23);
-            buttonResetAppointmentServiceId.TabIndex = 8;
-            buttonResetAppointmentServiceId.Text = "Сбросить";
-            buttonResetAppointmentServiceId.UseVisualStyleBackColor = true;
-            buttonResetAppointmentServiceId.Click += buttonResetAppointmentServiceId_Click;
+            labelSearchAppointmentService.AutoSize = true;
+            labelSearchAppointmentService.Location = new Point(6, 107);
+            labelSearchAppointmentService.Name = "labelSearchAppointmentService";
+            labelSearchAppointmentService.Size = new Size(47, 15);
+            labelSearchAppointmentService.TabIndex = 6;
+            labelSearchAppointmentService.Text = "Услуга:";
+            labelSearchAppointmentService.Click += label2_Click;
             // 
-            // numericUpDownSearchAppointmentServiceId
+            // labelSearchAppointmentMaster
             // 
-            numericUpDownSearchAppointmentServiceId.Location = new Point(6, 125);
-            numericUpDownSearchAppointmentServiceId.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            numericUpDownSearchAppointmentServiceId.Name = "numericUpDownSearchAppointmentServiceId";
-            numericUpDownSearchAppointmentServiceId.Size = new Size(143, 23);
-            numericUpDownSearchAppointmentServiceId.TabIndex = 7;
-            numericUpDownSearchAppointmentServiceId.ValueChanged += numericUpDown1_ValueChanged;
+            labelSearchAppointmentMaster.AutoSize = true;
+            labelSearchAppointmentMaster.Location = new Point(6, 63);
+            labelSearchAppointmentMaster.Name = "labelSearchAppointmentMaster";
+            labelSearchAppointmentMaster.Size = new Size(51, 15);
+            labelSearchAppointmentMaster.TabIndex = 3;
+            labelSearchAppointmentMaster.Text = "Мастер:";
             // 
-            // labelSearchAppointmentServiceId
+            // labelSearchAppointmentClient
             // 
-            labelSearchAppointmentServiceId.AutoSize = true;
-            labelSearchAppointmentServiceId.Location = new Point(6, 107);
-            labelSearchAppointmentServiceId.Name = "labelSearchAppointmentServiceId";
-            labelSearchAppointmentServiceId.Size = new Size(62, 15);
-            labelSearchAppointmentServiceId.TabIndex = 6;
-            labelSearchAppointmentServiceId.Text = "ID Услуги:";
-            labelSearchAppointmentServiceId.Click += label2_Click;
-            // 
-            // buttonResetAppointmentMasterId
-            // 
-            buttonResetAppointmentMasterId.Location = new Point(155, 81);
-            buttonResetAppointmentMasterId.Name = "buttonResetAppointmentMasterId";
-            buttonResetAppointmentMasterId.Size = new Size(91, 23);
-            buttonResetAppointmentMasterId.TabIndex = 5;
-            buttonResetAppointmentMasterId.Text = "Сбросить";
-            buttonResetAppointmentMasterId.UseVisualStyleBackColor = true;
-            buttonResetAppointmentMasterId.Click += buttonResetAppointmentMasterId_Click;
-            // 
-            // numericUpDownSearchAppointmentMasterId
-            // 
-            numericUpDownSearchAppointmentMasterId.Location = new Point(6, 81);
-            numericUpDownSearchAppointmentMasterId.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            numericUpDownSearchAppointmentMasterId.Name = "numericUpDownSearchAppointmentMasterId";
-            numericUpDownSearchAppointmentMasterId.Size = new Size(143, 23);
-            numericUpDownSearchAppointmentMasterId.TabIndex = 4;
-            // 
-            // labelSearchAppointmentMasterId
-            // 
-            labelSearchAppointmentMasterId.AutoSize = true;
-            labelSearchAppointmentMasterId.Location = new Point(6, 63);
-            labelSearchAppointmentMasterId.Name = "labelSearchAppointmentMasterId";
-            labelSearchAppointmentMasterId.Size = new Size(71, 15);
-            labelSearchAppointmentMasterId.TabIndex = 3;
-            labelSearchAppointmentMasterId.Text = "ID Мастера:";
-            // 
-            // buttonResetAppointmentClientId
-            // 
-            buttonResetAppointmentClientId.Location = new Point(155, 37);
-            buttonResetAppointmentClientId.Name = "buttonResetAppointmentClientId";
-            buttonResetAppointmentClientId.Size = new Size(91, 23);
-            buttonResetAppointmentClientId.TabIndex = 2;
-            buttonResetAppointmentClientId.Text = "Сбросить";
-            buttonResetAppointmentClientId.UseVisualStyleBackColor = true;
-            buttonResetAppointmentClientId.Click += buttonResetAppointmentClientId_Click;
-            // 
-            // numericUpDownSearchAppointmentClientId
-            // 
-            numericUpDownSearchAppointmentClientId.Location = new Point(6, 37);
-            numericUpDownSearchAppointmentClientId.Maximum = new decimal(new int[] { 10000, 0, 0, 0 });
-            numericUpDownSearchAppointmentClientId.Name = "numericUpDownSearchAppointmentClientId";
-            numericUpDownSearchAppointmentClientId.Size = new Size(143, 23);
-            numericUpDownSearchAppointmentClientId.TabIndex = 1;
-            // 
-            // labelSearchAppointmentClientId
-            // 
-            labelSearchAppointmentClientId.AutoSize = true;
-            labelSearchAppointmentClientId.Location = new Point(6, 19);
-            labelSearchAppointmentClientId.Name = "labelSearchAppointmentClientId";
-            labelSearchAppointmentClientId.Size = new Size(69, 15);
-            labelSearchAppointmentClientId.TabIndex = 0;
-            labelSearchAppointmentClientId.Text = "ID Клиента:";
+            labelSearchAppointmentClient.AutoSize = true;
+            labelSearchAppointmentClient.Location = new Point(6, 19);
+            labelSearchAppointmentClient.Name = "labelSearchAppointmentClient";
+            labelSearchAppointmentClient.Size = new Size(49, 15);
+            labelSearchAppointmentClient.TabIndex = 0;
+            labelSearchAppointmentClient.Text = "Клиент:";
             // 
             // buttonAddAppointment
             // 
@@ -1287,9 +1251,9 @@
             // startTimeAppointmentColumn
             // 
             startTimeAppointmentColumn.DataPropertyName = "StartTime";
-            dataGridViewCellStyle2.Format = "t";
-            dataGridViewCellStyle2.NullValue = null;
-            startTimeAppointmentColumn.DefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle5.Format = "t";
+            dataGridViewCellStyle5.NullValue = null;
+            startTimeAppointmentColumn.DefaultCellStyle = dataGridViewCellStyle5;
             startTimeAppointmentColumn.HeaderText = "Начало";
             startTimeAppointmentColumn.Name = "startTimeAppointmentColumn";
             startTimeAppointmentColumn.Width = 74;
@@ -1297,9 +1261,9 @@
             // endTimeAppointmentColumn
             // 
             endTimeAppointmentColumn.DataPropertyName = "EndTime";
-            dataGridViewCellStyle3.Format = "t";
-            dataGridViewCellStyle3.NullValue = null;
-            endTimeAppointmentColumn.DefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle6.Format = "t";
+            dataGridViewCellStyle6.NullValue = null;
+            endTimeAppointmentColumn.DefaultCellStyle = dataGridViewCellStyle6;
             endTimeAppointmentColumn.HeaderText = "Окончание";
             endTimeAppointmentColumn.Name = "endTimeAppointmentColumn";
             endTimeAppointmentColumn.Width = 94;
@@ -1324,9 +1288,9 @@
             // dateAppointmentColumn
             // 
             dateAppointmentColumn.DataPropertyName = "Date";
-            dataGridViewCellStyle4.Format = "d";
-            dataGridViewCellStyle4.NullValue = null;
-            dateAppointmentColumn.DefaultCellStyle = dataGridViewCellStyle4;
+            dataGridViewCellStyle7.Format = "d";
+            dataGridViewCellStyle7.NullValue = null;
+            dateAppointmentColumn.DefaultCellStyle = dataGridViewCellStyle7;
             dateAppointmentColumn.HeaderText = "Плановая дата визита";
             dateAppointmentColumn.Name = "dateAppointmentColumn";
             dateAppointmentColumn.Width = 106;
@@ -1388,9 +1352,6 @@
             groupBoxSearchAppointment.ResumeLayout(false);
             groupBoxSearchAppointment.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)numericUpDownSearchAppointmentPrice).EndInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDownSearchAppointmentServiceId).EndInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDownSearchAppointmentMasterId).EndInit();
-            ((System.ComponentModel.ISupportInitialize)numericUpDownSearchAppointmentClientId).EndInit();
             ((System.ComponentModel.ISupportInitialize)dataGridViewAppointments).EndInit();
             ResumeLayout(false);
             PerformLayout();
@@ -1480,19 +1441,13 @@
         private Label labelSearchClientBirthDate;
         private Button buttonSearchClient;
         private GroupBox groupBoxSearchAppointment;
-        private Button buttonResetAppointmentMasterId;
-        private NumericUpDown numericUpDownSearchAppointmentMasterId;
-        private Label labelSearchAppointmentMasterId;
-        private Button buttonResetAppointmentClientId;
-        private NumericUpDown numericUpDownSearchAppointmentClientId;
-        private Label labelSearchAppointmentClientId;
-        private Label labelSearchAppointmentServiceId;
-        private NumericUpDown numericUpDownSearchAppointmentServiceId;
+        private Label labelSearchAppointmentMaster;
+        private Label labelSearchAppointmentClient;
+        private Label labelSearchAppointmentService;
         private DateTimePicker dateTimePickerSearchAppointmentDate;
         private Label labelSearchAppointmentDate;
         private ComboBox comboBoxSearchAppointmentStatus;
         private Label labelSearchAppointmentStatus;
-        private Button buttonResetAppointmentServiceId;
         private Button buttonSearchAppointment;
         private NumericUpDown numericUpDownSearchAppointmentPrice;
         private Label labelSearchAppointmentPrice;
@@ -1522,5 +1477,8 @@
         private DataGridViewTextBoxColumn dateAppointmentColumn;
         private DataGridViewLinkColumn buttonEditAppointmentColumn;
         private DataGridViewButtonColumn buttonDeleteAppointmentColumn;
+        private ComboBox comboBoxSearchClient;
+        private ComboBox comboBoxSearchService;
+        private ComboBox comboBoxSearchMaster;
     }
 }

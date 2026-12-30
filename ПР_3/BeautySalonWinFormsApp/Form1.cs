@@ -194,7 +194,23 @@ namespace BeautySalonWinFormsApp
             dataGridViewAppointments.AutoGenerateColumns = false;
             dataGridViewAppointments.DataSource = appointments;
 
+            var clientSearchList = new List<Client> { new Client { id = 0, Surname = "(Все)" } };
+            clientSearchList.AddRange(clients);
+            comboBoxSearchClient.DataSource = clientSearchList;
+            comboBoxSearchClient.DisplayMember = "Surname";
+            comboBoxSearchClient.ValueMember = "id";
 
+            var masterSearchList = new List<Master> { new Master { id = 0, Surname = "(Все)" } };
+            masterSearchList.AddRange(masters);
+            comboBoxSearchMaster.DataSource = masterSearchList;
+            comboBoxSearchMaster.DisplayMember = "Surname";
+            comboBoxSearchMaster.ValueMember = "id";
+
+            var serviceSearchList = new List<Service> { new Service { id = 0, Title = "(Все)" } };
+            serviceSearchList.AddRange(Service);
+            comboBoxSearchService.DataSource = serviceSearchList;
+            comboBoxSearchService.DisplayMember = "Title";
+            comboBoxSearchService.ValueMember = "id";
 
         }
 
@@ -410,27 +426,17 @@ namespace BeautySalonWinFormsApp
             textBoxSearchClientPhoneNumber.Clear();
         }
 
-        private void buttonResetAppointmentClientId_Click(object sender, EventArgs e)
-        {
-            numericUpDownSearchAppointmentClientId.Value = 0;
-        }
-
-        private void buttonResetAppointmentMasterId_Click(object sender, EventArgs e)
-        {
-            numericUpDownSearchAppointmentMasterId.Value = 0;
-        }
-
-        private void buttonResetAppointmentServiceId_Click(object sender, EventArgs e)
-        {
-            numericUpDownSearchAppointmentServiceId.Value = 0;
-        }
-
         private void tabPageClients_Click(object sender, EventArgs e)
         {
 
         }
 
         private void MenuItemFile_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
         {
 
         }
