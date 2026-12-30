@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "n9EGCXSFD68=",
+  "dgSpecHash": "Xcki185SF8o=",
   "success": true,
-  "projectFilePath": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj",
+  "projectFilePath": "D:\\Users\\Anna\\Documents\\projects_VS\\test-repo\\BeautySalonWinFormsApp\\ПР_6\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\PC\\.nuget\\packages\\fastreport.compat\\2027.1.0\\fastreport.compat.2027.1.0.nupkg.sha512",
     "C:\\Users\\PC\\.nuget\\packages\\fastreport.opensource\\2027.1.0\\fastreport.opensource.2027.1.0.nupkg.sha512",
@@ -68,9 +68,9 @@
       "code": "NU1608",
       "level": "Warning",
       "message": "Версия обнаруженного пакета нарушает ограничение зависимости: Microsoft.CodeAnalysis.VisualBasic 4.0.1 требуется Microsoft.CodeAnalysis.Common (= 4.0.1), но в результате разрешения получена версия Microsoft.CodeAnalysis.Common 5.0.0.",
-      "projectPath": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj",
+      "projectPath": "D:\\Users\\Anna\\Documents\\projects_VS\\test-repo\\BeautySalonWinFormsApp\\ПР_6\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj",
       "warningLevel": 1,
-      "filePath": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj",
+      "filePath": "D:\\Users\\Anna\\Documents\\projects_VS\\test-repo\\BeautySalonWinFormsApp\\ПР_6\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj",
       "libraryId": "Microsoft.CodeAnalysis.Common",
       "targetGraphs": [
         "net10.0-windows"
@@ -80,9 +80,9 @@
       "code": "NU1701",
       "level": "Warning",
       "message": "Пакет \"OpenTK 3.1.0\" был восстановлен с помощью \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\", а не целевой платформы проекта \"net10.0-windows7.0\". Этот пакет может быть не полностью совместим с вашим проектом.",
-      "projectPath": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj",
+      "projectPath": "D:\\Users\\Anna\\Documents\\projects_VS\\test-repo\\BeautySalonWinFormsApp\\ПР_6\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj",
       "warningLevel": 1,
-      "filePath": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj",
+      "filePath": "D:\\Users\\Anna\\Documents\\projects_VS\\test-repo\\BeautySalonWinFormsApp\\ПР_6\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj",
       "libraryId": "OpenTK",
       "targetGraphs": [
         "net10.0-windows"
@@ -92,9 +92,9 @@
       "code": "NU1701",
       "level": "Warning",
       "message": "Пакет \"OpenTK.GLControl 3.1.0\" был восстановлен с помощью \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\", а не целевой платформы проекта \"net10.0-windows7.0\". Этот пакет может быть не полностью совместим с вашим проектом.",
-      "projectPath": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj",
+      "projectPath": "D:\\Users\\Anna\\Documents\\projects_VS\\test-repo\\BeautySalonWinFormsApp\\ПР_6\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj",
       "warningLevel": 1,
-      "filePath": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj",
+      "filePath": "D:\\Users\\Anna\\Documents\\projects_VS\\test-repo\\BeautySalonWinFormsApp\\ПР_6\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj",
       "libraryId": "OpenTK.GLControl",
       "targetGraphs": [
         "net10.0-windows"
@@ -104,9 +104,9 @@
       "code": "NU1701",
       "level": "Warning",
       "message": "Пакет \"SkiaSharp.Views.WindowsForms 3.119.2\" был восстановлен с помощью \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\", а не целевой платформы проекта \"net10.0-windows7.0\". Этот пакет может быть не полностью совместим с вашим проектом.",
-      "projectPath": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj",
+      "projectPath": "D:\\Users\\Anna\\Documents\\projects_VS\\test-repo\\BeautySalonWinFormsApp\\ПР_6\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj",
       "warningLevel": 1,
-      "filePath": "D:\\Users\\Anna\\Documents\\projects_VS\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj",
+      "filePath": "D:\\Users\\Anna\\Documents\\projects_VS\\test-repo\\BeautySalonWinFormsApp\\ПР_6\\BeautySalonWinFormsApp\\BeautySalonWinFormsApp.csproj",
       "libraryId": "SkiaSharp.Views.WindowsForms",
       "targetGraphs": [
         "net10.0-windows"

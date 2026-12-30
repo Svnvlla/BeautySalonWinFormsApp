@@ -12,6 +12,7 @@ namespace BeautySalonWinFormsApp
         public FormBeautySalon()
         {
             InitializeComponent();
+            LoadSearchComboBoxes();
             _context = new BeautySalonContext();
             _context.Database.EnsureCreated();
             dataGridViewServices.AutoGenerateColumns = false;
@@ -24,6 +25,26 @@ namespace BeautySalonWinFormsApp
             LoadAppointments();
         }
 
+        private void LoadSearchComboBoxes()
+        {
+            var clientList = new List<Client> { new Client { id = 0, Surname = "(Все)" } };
+            clientList.AddRange(_context.Clients.ToList());
+            comboBoxSearchClient.DataSource = clientList;
+            comboBoxSearchClient.DisplayMember = "Surname";
+            comboBoxSearchClient.ValueMember = "id";
+
+            var masterList = new List<Master> { new Master { id = 0, Surname = "(Все)" } };
+            masterList.AddRange(_context.Masters.ToList());
+            comboBoxSearchMaster.DataSource = masterList;
+            comboBoxSearchMaster.DisplayMember = "Surname";
+            comboBoxSearchMaster.ValueMember = "id";
+
+            var serviceList = new List<Service> { new Service { id = 0, Title = "(Все)" } };
+            serviceList.AddRange(_context.Services.ToList());
+            comboBoxSearchService.DataSource = serviceList;
+            comboBoxSearchService.DisplayMember = "Title";
+            comboBoxSearchService.ValueMember = "id";
+        }
         private void LoadServices()
         {
             dataGridViewServices.DataSource = _context.Services.ToList();
@@ -350,9 +371,9 @@ namespace BeautySalonWinFormsApp
 
         private void buttonResetAppointment_Click_Click(object sender, EventArgs e)
         {
-            numericUpDownSearchAppointmentClientId.Value = 0;
-            numericUpDownSearchAppointmentMasterId.Value = 0;
-            numericUpDownSearchAppointmentServiceId.Value = 0;
+            comboBoxSearchClient.SelectedIndex = 0;
+            comboBoxSearchMaster.SelectedIndex = 0;
+            comboBoxSearchService.SelectedIndex = 0;
             comboBoxSearchAppointmentStatus.SelectedIndex = -1;
             dateTimePickerSearchAppointmentDate.Value = DateTime.Now;
             numericUpDownSearchAppointmentPrice.Value = 0;
@@ -436,19 +457,23 @@ namespace BeautySalonWinFormsApp
                     .Include(a => a.Service)
                     .AsQueryable();
 
-                if (numericUpDownSearchAppointmentClientId.Value > 0)
+                int selectedClientId = comboBoxSearchClient.SelectedValue != null ? (int)comboBoxSearchClient.SelectedValue : 0;
+                int selectedMasterId = comboBoxSearchMaster.SelectedValue != null ? (int)comboBoxSearchMaster.SelectedValue : 0;
+                int selectedServiceId = comboBoxSearchService.SelectedValue != null ? (int)comboBoxSearchService.SelectedValue : 0;
+
+                if (selectedClientId > 0)
                 {
-                    query = query.Where(a => a.ClientId == (int)numericUpDownSearchAppointmentClientId.Value);
+                    query = query.Where(a => a.ClientId == selectedClientId);
                 }
 
-                if (numericUpDownSearchAppointmentMasterId.Value > 0)
+                if (selectedMasterId > 0)
                 {
-                    query = query.Where(a => a.MasterId == (int)numericUpDownSearchAppointmentMasterId.Value);
+                    query = query.Where(a => a.MasterId == selectedMasterId);
                 }
 
-                if (numericUpDownSearchAppointmentServiceId.Value > 0)
+                if (selectedServiceId > 0)
                 {
-                    query = query.Where(a => a.ServiceId == (int)numericUpDownSearchAppointmentServiceId.Value);
+                    query = query.Where(a => a.ServiceId == selectedServiceId);
                 }
 
                 if (!string.IsNullOrWhiteSpace(comboBoxSearchAppointmentStatus.Text))
